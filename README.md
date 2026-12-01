@@ -28,7 +28,7 @@
 ### 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YakootShaker&show_icons=true&custom_title=Stats&bg_color=0D1117&title_color=2EA043&icon_color=2EA043&text_color=C9D1D9&border_color=2EA043" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=YakootShaker&show_icons=true&custom_title=Stats&bg_color=0D1117&title_color=2EA043&icon_color=2EA043&text_color=C9D1D9&border_color=2EA043" alt="GitHub Stats"/>
   <img height="165" src="https://streak-stats.demolab.com/?user=YakootShaker&hide_title=true&background=0D1117&border=2EA043&ring=2EA043&fire=2EA043&currStreakNum=2EA043&currStreakLabel=2EA043&sideNums=2EA043&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
 </p>
 
