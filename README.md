@@ -10,22 +10,23 @@
 
 <br>
 
-### 🚀 Tech
+### Tech
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=java&logoColor=2EA043" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=2EA043" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=2EA043" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=2EA043" alt="Git"/>
+  <img src="https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge&logo=visual-studio-code&logoColor=2EA043" alt="VS Code"/>
 </p>
 
-### 🌱 Now
+### Now
 
-- 🤖 **NTI**: Machine Learning track
-- 🛠️ **DEBI Internship**: real-world AI & Data Engineering projects
+- 🟢 **ITI**: Ai & Machine Learning track
+- 🟢 **NTI**: Machine Learning track
+- 🟢 **DEBI Internship**: real-world AI & Data Engineering projects
 
-### 📊 Stats
+### Stats
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=YakootShaker&hide_title=true&background=0D1117&border=2EA043&ring=2EA043&fire=2EA043&currStreakNum=2EA043&currStreakLabel=2EA043&sideNums=2EA043&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
@@ -38,20 +39,20 @@
   </picture>
 </p>
 
-### 💬 Let's connect
+### Let's connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=2EA043" alt="LinkedIn"/>
   </a>
   <a href="mailto:yakoot537@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=2EA043" alt="Email"/>
   </a>
   <a href="https://www.instagram.com/yakoot33" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=2EA043" alt="Instagram"/>
   </a>
   <a href="https://wa.me/201147351772" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+    <img src="https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&logo=whatsapp&logoColor=2EA043" alt="WhatsApp"/>
   </a>
 </p>
 
