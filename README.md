@@ -31,6 +31,13 @@
   <img height="165" src="https://streak-stats.demolab.com/?user=YakootShaker&hide_title=true&background=0D1117&border=2EA043&ring=2EA043&fire=2EA043&currStreakNum=2EA043&currStreakLabel=2EA043&sideNums=2EA043&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YakootShaker/YakootShaker/output/github-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/YakootShaker/YakootShaker/output/github-snake.svg">
+  </picture>
+</p>
+
 ### 💬 Let's connect
 
 <p align="center">
