@@ -20,10 +20,10 @@
   <img src="https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge&logo=visual-studio-code&logoColor=2EA043" alt="VS Code"/>
 </p>
 
-### Now
+### experiance
 
-- 🟢 **ITI**: Ai & Machine Learning track
-- 🟢 **NTI**: Machine Learning track
+- 🟢 **ITI**: Ai & Machine Learning Trainee
+- 🟢 **NTI**: Machine Learning trainee
 - 🟢 **DEBI Internship**: real-world AI & Data Engineering projects
 
 ### Stats
