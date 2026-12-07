@@ -48,9 +48,6 @@
   <a href="mailto:yakoot537@gmail.com">
     <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=2EA043" alt="Email"/>
   </a>
-  <a href="https://www.instagram.com/yakoot33" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=2EA043" alt="Instagram"/>
-  </a>
   <a href="https://wa.me/201147351772" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&logo=whatsapp&logoColor=2EA043" alt="WhatsApp"/>
   </a>
