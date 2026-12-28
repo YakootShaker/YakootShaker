@@ -22,9 +22,9 @@
 
 ### experiance
 
-- 🟢 **ITI**: Ai & Machine Learning Trainee
-- 🟢 **NTI**: Machine Learning trainee
-- 🟢 **DEBI Internship**: real-world AI & Data Engineering projects
+-  **ITI**: Ai & Machine Learning Trainee
+-  **NTI**: Machine Learning trainee
+-  **DEBI Internship**: real-world AI & Data Engineering projects
 
 ### Stats
 
